@@ -1,0 +1,9 @@
+{
+  "name": "fingerjoint",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Finger-jointed boxes for laser cutting, with kerf compensation, SVG and DXF",
+  "license": "MIT",
+  "scripts": { "test": "node --test" }
+}

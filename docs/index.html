@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fingerjoint: laser-cut boxes that fit</title>
+<meta name="description" content="Finger-jointed boxes for laser cutting, with kerf compensation. Exports SVG and DXF.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<form id="form">
+  <h1>Fingerjoint</h1>
+  <fieldset>
+    <legend>Box, in mm</legend>
+    <label>Width <input type="number" name="width" value="180" min="10" step="any"></label>
+    <label>Depth <input type="number" name="depth" value="120" min="10" step="any"></label>
+    <label>Height <input type="number" name="height" value="90" min="10" step="any"></label>
+    <label class="check"><input type="checkbox" name="inside"> These are inner sizes</label>
+    <label class="check"><input type="checkbox" name="lid"> Lid</label>
+    <label class="check"><input type="checkbox" name="handles" checked> Handles</label>
+  </fieldset>
+  <fieldset>
+    <legend>Material</legend>
+    <label>Thickness <input type="number" name="thickness" value="3" min="0.5" step="any"></label>
+    <label>Finger width <input type="number" name="finger" value="12" min="1" step="any"></label>
+    <label>Kerf <input type="number" name="kerf" value="0.15" min="0" max="1" step="any"></label>
+  </fieldset>
+  <fieldset>
+    <legend>Sheet</legend>
+    <label>Width <input type="number" name="sheetWidth" value="600" min="50" step="any"></label>
+    <label>Height <input type="number" name="sheetHeight" value="300" min="50" step="any"></label>
+  </fieldset>
+  <div class="save"><button type="button" id="svg">Save SVG</button><button type="button" id="dxf">Save DXF</button></div>
+  <p id="note" role="status"></p>
+</form>
+<main>
+  <svg id="assembled" role="img" aria-label="Assembled box"></svg>
+  <div id="sheets"></div>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
